@@ -1,0 +1,65 @@
+"""
+Theme system: dark & light mode color palettes + fonts.
+"""
+
+DARK = {
+    "bg":            "#0D0D14",
+    "sidebar":       "#12121C",
+    "card":          "#1A1A2E",
+    "card_hover":    "#1F1F38",
+    "surface":       "#16213E",
+    "border":        "#2A2A4A",
+    "text":          "#E8E8FF",
+    "text_sub":      "#8888BB",
+    "text_muted":    "#555580",
+    "accent":        "#00D4FF",
+    "accent2":       "#6C63FF",
+    "accent3":       "#FF6B9D",
+    "success":       "#A8FF78",
+    "danger":        "#FF6B6B",
+    "warning":       "#FFB347",
+    "nav_active":    "#1E1E3A",
+    "nav_hover":     "#16162A",
+    "input_bg":      "#12121C",
+    "modal_bg":      "#12121C",
+    "scrollbar":     "#2A2A4A",
+    "star_on":       "#FFD700",
+    "star_off":      "#333355",
+}
+
+LIGHT = {
+    "bg":            "#F0F0F8",
+    "sidebar":       "#E4E4F0",
+    "card":          "#FFFFFF",
+    "card_hover":    "#F5F5FF",
+    "surface":       "#EAEAF5",
+    "border":        "#D0D0E8",
+    "text":          "#1A1A2E",
+    "text_sub":      "#444466",
+    "text_muted":    "#888899",
+    "accent":        "#0099CC",
+    "accent2":       "#5A52D5",
+    "accent3":       "#E0547D",
+    "success":       "#5AA84A",
+    "danger":        "#D94F4F",
+    "warning":       "#CC7722",
+    "nav_active":    "#D8D8F0",
+    "nav_hover":     "#DCDCF0",
+    "input_bg":      "#FFFFFF",
+    "modal_bg":      "#FFFFFF",
+    "scrollbar":     "#C8C8E0",
+    "star_on":       "#FFB800",
+    "star_off":      "#CCCCDD",
+}
+
+FONTS = {
+    "title":   ("Helvetica Neue", 26, "bold"),
+    "heading": ("Helvetica Neue", 15, "bold"),
+    "body":    ("Helvetica Neue", 13),
+    "small":   ("Helvetica Neue", 11),
+    "tiny":    ("Helvetica Neue", 10),
+    "mono":    ("Courier New", 12),
+    "nav":     ("Helvetica Neue", 13, "bold"),
+    "avatar":  ("Helvetica Neue", 18, "bold"),
+    "card_name": ("Helvetica Neue", 14, "bold"),
+}
